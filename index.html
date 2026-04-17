@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="index.css">
+    <title>WebApp</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+</head>
+
+<body>
+   <div id="superior">
+       Nom de la webapp
+   </div>
+    <div id="seccio_0" class="seccio">
+      <div>
+        Inici de sessió    
+      </div> 
+      <div id="credencials">    
+        <div>
+          <label for="nom_usuari">Nom d'usuari</label>
+          <input type="text" id="nom_usuari">
+        </div>
+        <div>
+          <label for="contrasenya">Contrasenya</label>        
+          <input type="password" id="contrasenya">
+        </div>
+      </div>
+      <div id="botons_sessio">    
+        <button>Inicia sessió</button>
+        <button>Nou usuari</button>
+      </div>         
+    </div>  
+
+    <div id="seccio_2" class="seccio">
+      <div id="div_foto">    
+        <i id="icona_camera" class="fa-solid fa-image"></i>    
+      </div>
+      <div id="div_control">    
+          <label for="obturador">    
+            <i class="fa-solid fa-circle-dot"></i>    
+          </label>
+          <input type="file" accept="image/*" id="obturador" capture="camera" /> 
+          <i id="desa" class="fa-solid fa-check"></i>    
+      </div>
+    </div>
+
+   <div id="seccio_3" class="seccio">
+       Secció 3
+   </div>
+
+   <div id="seccio_4" class="seccio">
+       Secció 4
+   </div>
+
+   <div id="menu">
+        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-camera"></i>
+        <i class="fa-solid fa-image"></i>
+        <i class="fa-solid fa-map"></i>
+        <i class="fa-solid fa-right-from-bracket"></i>
+   </div>
+
+
+    <canvas id="canvas"></canvas>
+    <div id="div_gran">
+      <img id="foto_gran" />
+    </div>
+
+
+</body>
+</html>
